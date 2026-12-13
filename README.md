@@ -14,65 +14,65 @@
   <img src="https://img.shields.io/badge/Editor-Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim badge" />
 </p>
 
-Repository ini berisi kumpulan latihan C++ dari materi paling dasar sampai latihan kecil yang lebih menantang. Proyek ini cocok dipakai sebagai catatan belajar, arsip tugas, dan syllabus pribadi untuk memahami alur pemrograman C++ secara bertahap.
+This repository holds a collection of C++ exercises, from the most basic material up to slightly more challenging small exercises. It works well as study notes, an assignment archive, and a personal syllabus for understanding the C++ programming flow step by step.
 
-## Isi Materi
+## Material Overview
 
-| Level | Materi | Contoh File |
+| Level | Material | Example Files |
 | --- | --- | --- |
-| 01 | Dasar C++, `cout`, `cin`, variabel, tipe data | `nabil.cpp`, `dimas.cpp`, `TEST VSCODE.cpp` |
-| 02 | Operator, aritmatika, dan perhitungan sederhana | `luas segitiga.cpp`, `luas permukaan kubus.cpp`, `kalkulator trustech.cpp` |
-| 03 | Percabangan `if`, `else`, dan logika kondisi | `lampu merah.cpp`, `ganjil genap nabil.cpp`, `NIP PNS.cpp` |
-| 04 | Perulangan `for`, `while`, dan `do while` | `while.cpp`, `4 LOOPING WHILE.cpp`, `DO WHILE TOTAL BELANJA BUKU.cpp` |
-| 05 | Pola dan latihan nested loop | `looping pola.cpp`, `LOOPING SEGITA & PERSEGI FOR.cpp` |
-| 06 | Array, vector, dan pengolahan data sederhana | `basic array.cpp`, `array1dimensi.cpp`, `VECTOR & LIST (looping foreach).cpp` |
+| 01 | C++ basics, `cout`, `cin`, variables, data types | `nabil.cpp`, `dimas.cpp`, `TEST VSCODE.cpp` |
+| 02 | Operators, arithmetic, and simple calculations | `luas segitiga.cpp`, `luas permukaan kubus.cpp`, `kalkulator trustech.cpp` |
+| 03 | Branching with `if`, `else`, and conditional logic | `lampu merah.cpp`, `ganjil genap nabil.cpp`, `NIP PNS.cpp` |
+| 04 | `for`, `while`, and `do while` loops | `while.cpp`, `4 LOOPING WHILE.cpp`, `DO WHILE TOTAL BELANJA BUKU.cpp` |
+| 05 | Patterns and nested loop exercises | `looping pola.cpp`, `LOOPING SEGITA & PERSEGI FOR.cpp` |
+| 06 | Arrays, vectors, and simple data processing | `basic array.cpp`, `array1dimensi.cpp`, `VECTOR & LIST (looping foreach).cpp` |
 | 07 | File handling | `nyoba fstream.cpp`, `nama.txt` |
-| 08 | Class, constructor, dan dasar OOP | `class + constructor.cpp` |
-| 09 | Mini project dan eksperimen | `game ular.cpp`, `beep.cpp`, `shutdown.cpp` |
+| 08 | Classes, constructors, and OOP basics | `class + constructor.cpp` |
+| 09 | Mini projects and experiments | `game ular.cpp`, `beep.cpp`, `shutdown.cpp` |
 
-## Cara Menjalankan
+## How to Run
 
-Pastikan compiler C++ sudah terpasang. Untuk Windows bisa memakai MinGW, MSYS2, atau compiler bawaan Visual Studio. Untuk Linux/WSL bisa memakai `g++`.
+Make sure a C++ compiler is installed. On Windows you can use MinGW, MSYS2, or the compiler bundled with Visual Studio. On Linux/WSL you can use `g++`.
 
-Contoh compile satu file:
+Example of compiling a single file:
 
 ```bash
 g++ "luas segitiga.cpp" -o luas-segitiga
 ./luas-segitiga
 ```
 
-Untuk nama file yang memakai spasi, selalu gunakan tanda kutip:
+For filenames containing spaces, always use quotes:
 
 ```bash
 g++ "VECTOR & LIST (looping foreach).cpp" -o vector-list
 ./vector-list
 ```
 
-Beberapa file memakai library khusus Windows seperti `conio.h` atau perintah `system("cls")`, sehingga lebih cocok dijalankan di Windows atau perlu disesuaikan jika dijalankan di Linux/WSL.
+Some files use Windows-specific libraries such as `conio.h` or the `system("cls")` command, so they are better run on Windows or need adjusting if run on Linux/WSL.
 
-## Urutan Belajar yang Disarankan
+## Suggested Learning Order
 
-1. Pahami struktur program C++: `#include`, `using namespace std`, `int main()`, dan `return`.
-2. Latih input dan output memakai `cin` dan `cout`.
-3. Kuasai variabel, tipe data, operator aritmatika, dan operator perbandingan.
-4. Masuk ke percabangan: `if`, `else if`, `else`, dan operator logika.
-5. Pelajari perulangan: `for`, `while`, dan `do while`.
-6. Latih nested loop dengan membuat pola angka atau pola bintang.
-7. Pelajari array dan vector untuk menyimpan banyak data.
-8. Mulai belajar fungsi agar kode lebih rapi dan tidak terlalu panjang.
-9. Pelajari file handling dengan `fstream`.
-10. Masuk ke dasar OOP: `class`, object, constructor, method, dan access modifier.
-11. Buat mini project sederhana seperti kalkulator, sistem parkir, data siswa, atau game console.
+1. Understand the structure of a C++ program: `#include`, `using namespace std`, `int main()`, and `return`.
+2. Practice input and output with `cin` and `cout`.
+3. Master variables, data types, arithmetic operators, and comparison operators.
+4. Move on to branching: `if`, `else if`, `else`, and logical operators.
+5. Learn loops: `for`, `while`, and `do while`.
+6. Practice nested loops by building number or star patterns.
+7. Learn arrays and vectors for storing many pieces of data.
+8. Start learning functions so your code stays tidy and doesn't grow too long.
+9. Learn file handling with `fstream`.
+10. Move on to OOP basics: `class`, objects, constructors, methods, and access modifiers.
+11. Build simple mini projects such as a calculator, parking system, student data, or console game.
 
-## Ide Pengembangan Project
+## Project Development Ideas
 
-- Rapikan nama file agar lebih konsisten, misalnya `01-dasar-input-output.cpp`.
-- Pisahkan file berdasarkan folder materi, seperti `01-dasar`, `02-percabangan`, dan `03-looping`.
-- Tambahkan komentar singkat di setiap file untuk menjelaskan tujuan latihan.
-- Buat file latihan baru untuk fungsi, pointer, struct, inheritance, dan exception handling.
-- Hindari contoh teks yang tidak sopan agar repository nyaman dibaca oleh siapa pun.
+- Rename files for consistency, for example `01-dasar-input-output.cpp`.
+- Split files into material folders such as `01-dasar`, `02-percabangan`, and `03-looping`.
+- Add a short comment to each file explaining the exercise's goal.
+- Create new exercise files for functions, pointers, structs, inheritance, and exception handling.
+- Avoid rude sample text so the repository is comfortable for anyone to read.
 
-## Struktur yang Bisa Dipakai Nanti
+## Possible Future Structure
 
 ```text
 sylabus-cpp/
@@ -86,60 +86,60 @@ sylabus-cpp/
 └── README.md
 ```
 
-## Tools yang Direkomendasikan
+## Recommended Tools
 
-| Tool | Fungsi |
+| Tool | Function |
 | --- | --- |
-| C++ | Bahasa pemrograman utama |
-| g++ | Compiler untuk menjalankan program C++ |
-| Visual Studio Code | Editor ringan dengan banyak extension |
-| Neovim | Editor terminal untuk latihan workflow cepat |
-| Git | Version control untuk menyimpan riwayat perubahan |
-| GitHub | Tempat publikasi dan dokumentasi project |
+| C++ | Main programming language |
+| g++ | Compiler for running C++ programs |
+| Visual Studio Code | Lightweight editor with many extensions |
+| Neovim | Terminal editor for practicing a fast workflow |
+| Git | Version control for keeping a history of changes |
+| GitHub | Place to publish and document the project |
 
-Extension VS Code yang berguna:
+Useful VS Code extensions:
 
-- C/C++ dari Microsoft
+- C/C++ from Microsoft
 - Code Runner
 - Error Lens
-- CMake Tools, jika nanti belajar project C++ yang lebih besar
+- CMake Tools, if you later take on larger C++ projects
 
-## Daftar Pustaka Belajar C++
+## C++ Learning Resources
 
-Mulai dari sumber yang paling ramah pemula, lalu naik ke referensi yang lebih lengkap:
+Start with the most beginner-friendly sources, then move up to more complete references:
 
 1. [Programiz - C++ Programming](https://www.programiz.com/cpp-programming)  
-   Cocok untuk pemula karena penjelasannya ringkas dan banyak contoh dasar.
+   Great for beginners thanks to concise explanations and plenty of basic examples.
 
 2. [W3Schools - C++ Tutorial](https://www.w3schools.com/cpp/)  
-   Bagus untuk mengenal syntax dasar, latihan singkat, dan review cepat.
+   Good for learning basic syntax, short exercises, and quick review.
 
 3. [LearnCpp](https://www.learncpp.com/)  
-   Salah satu sumber belajar C++ paling lengkap dan terstruktur dari dasar sampai konsep lanjutan.
+   One of the most complete and well-structured C++ learning sources, from basics to advanced concepts.
 
 4. [cplusplus.com](https://cplusplus.com/doc/tutorial/)  
-   Berguna sebagai tutorial dan referensi library standar C++.
+   Useful as a tutorial and a reference for the C++ standard library.
 
 5. [cppreference](https://en.cppreference.com/w/)  
-   Referensi resmi gaya dokumentasi untuk standard library C++. Cocok dipakai setelah mulai terbiasa membaca dokumentasi teknis.
+   The reference-documentation style source for the C++ standard library. Good to use once you're comfortable reading technical documentation.
 
 6. [The Cherno - C++ YouTube Playlist](https://www.youtube.com/@TheCherno)  
-   Cocok untuk memahami konsep C++ dengan visual dan penjelasan praktis.
+   Great for understanding C++ concepts visually with practical explanations.
 
 7. [freeCodeCamp - C++ Course](https://www.freecodecamp.org/news/tag/cpp/)  
-   Sumber tambahan untuk belajar lewat artikel dan kursus panjang.
+   An extra source for learning through articles and long-form courses.
 
-## Target Belajar
+## Learning Goals
 
-Setelah menyelesaikan syllabus ini, target minimal yang bisa dicapai:
+After finishing this syllabus, these are the minimum targets you can reach:
 
-- Bisa membuat program console sederhana.
-- Bisa memakai percabangan dan perulangan untuk menyelesaikan masalah.
-- Bisa menyimpan dan mengolah banyak data dengan array atau vector.
-- Bisa membaca dan menulis file sederhana.
-- Bisa memahami dasar class dan object.
-- Bisa membuat mini project C++ yang rapi dan bisa dijelaskan ulang.
+- You can write a simple console program.
+- You can use branching and loops to solve problems.
+- You can store and process lots of data with arrays or vectors.
+- You can read from and write to simple files.
+- You can understand the basics of classes and objects.
+- You can build a tidy C++ mini project and explain it again.
 
 ---
 
-> Belajar C++ itu bertahap. Yang penting bukan langsung hafal semua syntax, tapi sering latihan, paham alur program, dan berani memperbaiki error satu per satu.
+> Learning C++ is gradual. What matters isn't memorizing every syntax at once, but practicing often, understanding the program flow, and daring to fix errors one by one.
